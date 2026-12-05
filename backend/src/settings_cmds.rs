@@ -12,8 +12,8 @@ use tauri_plugin_notification::NotificationExt;
 
 // Cargo.toml 需包含 tauri-plugin-notification = "2"；
 // 在应用 Builder 上注册 .plugin(tauri_plugin_notification::init())。
-const CURRENT_VERSION: &str = "2.6.5";
-const UPDATE_ENDPOINT: &str = "/v1/update?channel=windows&version=2.6.5";
+const CURRENT_VERSION: &str = "2.6.6";
+const UPDATE_ENDPOINT: &str = "/v1/update?channel=windows&version=2.6.6";
 
 static SETTINGS_LOCK: Mutex<()> = Mutex::new(());
 static LOG_LOCK: Mutex<()> = Mutex::new(());

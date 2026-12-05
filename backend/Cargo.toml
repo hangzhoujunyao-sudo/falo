@@ -1,6 +1,6 @@
 [package]
 name = "falo-oss"
-version = "2.6.5"
+version = "2.6.6"
 edition = "2021"
 description = "飞译桌面工作台（Tauri 2 + WebView2）"
 license = "MIT"

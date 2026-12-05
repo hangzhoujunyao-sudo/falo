@@ -62,9 +62,9 @@ class Store:
     def request(self, method, path, body, token, ip='local'):
         now = int(time.time())
         if path == '/health' and method == 'GET':
-            return {'ok': True, 'service': 'Falo', 'version': '2.6.5'}
+            return {'ok': True, 'service': 'Falo', 'version': '2.6.6'}
         if path == '/v1/update' and method == 'GET':
-            return {'ok': True, 'has_update': False, 'version': '2.6.5'}
+            return {'ok': True, 'has_update': False, 'version': '2.6.6'}
         if path in ('/membership/list_plans', '/v1/membership/plans') and method == 'GET':
             return {'ok': True, 'success': True, 'plans': [], 'message': '自托管服务，由管理员配置账号与席位'}
         if path in ('/membership/register', '/membership/auth', '/membership/renew'):

@@ -106,8 +106,8 @@
       if (app && typeof app.getVersion === "function") {
         try { version = (await app.getVersion()) || ""; } catch (e) { version = ""; }
       }
-      if (!version) version = "2.6.5";   // 与应用版本保持一致的兜底值
-      if (version === "0.0.0") version = "2.6.5";
+      if (!version) version = "2.6.6";   // 与应用版本保持一致的兜底值
+      if (version === "0.0.0") version = "2.6.6";
       window.__faloAppVersion = version;
       for (const el of document.querySelectorAll("[data-version-ref]")) {
         el.textContent = "飞译 " + version;

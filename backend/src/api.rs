@@ -6,7 +6,7 @@ use reqwest::{Client, Method, Response, StatusCode, Url};
 use serde_json::{Map, Value};
 
 const REQUEST_TIMEOUT: Duration = Duration::from_secs(15);
-const USER_AGENT_VALUE: &str = "Falo/2.6.5";
+const USER_AGENT_VALUE: &str = "Falo/2.6.6";
 const RESPONSE_SNIPPET_LIMIT: usize = 200;
 
 /// 未配置服务地址时使用本机自托管服务（仓库 `server/`）。

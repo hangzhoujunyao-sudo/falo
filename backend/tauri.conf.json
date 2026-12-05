@@ -1,6 +1,6 @@
 {
   "productName": "飞译",
-  "version": "2.6.5",
+  "version": "2.6.6",
   "identifier": "app.falo.desktop",
   "build": {
     "frontendDist": "../frontend"
